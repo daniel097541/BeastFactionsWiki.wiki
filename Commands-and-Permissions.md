@@ -10,7 +10,7 @@ Command | Permission | Meaning
 /f claim <radius> [faction name]	| beastfactions.multiclaim.others |	Claim in a radius for others faction.
 /f autoclaim |	none |	Auto-claim land when you walk over wilderness for your faction.
 /f autoclaim [faction name] |	beastfactions.autoclaim.others |	Auto-claim land when you walk over wilderness for others faction.
-/f autohelp |	none |	Show help for all commands.
+/f fly |	none |	Fly inside your factions land.
 /f boom [on/off] |	factions.noboom	| Toggle peaceful explosions in your faction's territory on or off.
 /f bypass |	factions.bypass | Set yourself to bypass faction permission checks.
 /f chat <mode>	| factions.chat	| Toggle chat modes or specify which channel you want to be in (public, alliance, faction, truce)
