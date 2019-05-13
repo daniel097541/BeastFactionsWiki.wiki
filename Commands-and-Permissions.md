@@ -11,9 +11,9 @@ Command | Permission | Meaning
 /f autoclaim |	none |	Auto-claim land when you walk over wilderness for your faction.
 /f autoclaim [faction name] |	beastfactions.autoclaim.others |	Auto-claim land when you walk over wilderness for others faction.
 /f fly |	none |	Fly inside your factions land.
-/f boom [on/off] |	factions.noboom	| Toggle peaceful explosions in your faction's territory on or off.
-/f bypass |	factions.bypass | Set yourself to bypass faction permission checks.
-/f chat <mode>	| factions.chat	| Toggle chat modes or specify which channel you want to be in (public, alliance, faction, truce)
+/f invite <player name> |	none	| Invite a player to your faction.
+/f invite cancel <player name> |	none	| Cancel an invitation of a player to your faction.
+/f join 	| factions.chat	| Toggle chat modes or specify which channel you want to be in (public, alliance, faction, truce)
 /f chatspy |	factions.chatspy |	Enable spying on all private chat channels.
 /f claim [radius] [faction] |	factions.claim	| Claim land for your faction given an optional radius. Admins can specify other factions and claim for them.
 /f claimline <chunks> [direction] [faction] |	factions.claimline |	Claim land in a line for your faction given an optional length and direction. Admins can specify other factions and claim for them.
