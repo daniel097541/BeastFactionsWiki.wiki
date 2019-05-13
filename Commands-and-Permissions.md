@@ -1,10 +1,11 @@
-All commands in alphabetical order.
+View all commands of the plugin.
 
 Command | Permission | Meaning
 --- | --- | ---
 /f create [name] |	none |	Create a new faction.
-/f ahome <target> |	factions.ahome |	Teleport a player to their faction's home.
-/f announce <message…>	| factions.announce |	Send a message to players in your faction.
+/f disband |	none |	Disband your faction.
+/f claim	| none |	Claim the chunk you are in for your faction.
+/f claim [faction name]	| none |	Claim the chunk you are in for target faction.
 /f autoclaim [faction] |	factions.autoclaim |	Auto-claim land when you walk over wilderness for your faction. Admins can specify other factions and claim for them.
 /f autohelp |	none |	Show help for all commands.
 /f boom [on/off] |	factions.noboom	| Toggle peaceful explosions in your faction's territory on or off.
