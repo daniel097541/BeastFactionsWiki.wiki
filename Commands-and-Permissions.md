@@ -8,7 +8,6 @@ Command | Permission | Meaning
 /f claim [faction name]	| beastfactions.claim.others |	Claim the chunk you are in for target faction.
 /f claim <radius>	| none |	Claim in a radius for your faction.
 /f claim <radius> [faction name]	| beastfactions.multiclaim.others |	Claim in a radius for others faction.
-
 /f autoclaim [faction] |	factions.autoclaim |	Auto-claim land when you walk over wilderness for your faction. Admins can specify other factions and claim for them.
 /f autohelp |	none |	Show help for all commands.
 /f boom [on/off] |	factions.noboom	| Toggle peaceful explosions in your faction's territory on or off.
