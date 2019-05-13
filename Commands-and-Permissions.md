@@ -6,18 +6,18 @@ Command | Permission | Meaning
 /f disband |	none |	Disband your faction.
 /f claim	| none |	Claim the chunk you are in for your faction.
 /f claim [faction name]	| beastfactions.claim.others |	Claim the chunk you are in for target faction.
-/f claim <radius>	| none |	Claim in a radius for your faction.
-/f claim <radius> [faction name]	| beastfactions.multiclaim.others |	Claim in a radius for others faction.
+/f claim [radius]	| none |	Claim in a radius for your faction.
+/f claim [radius] [faction name]	| beastfactions.multiclaim.others |	Claim in a radius for others faction.
 /f autoclaim |	none |	Auto-claim land when you walk over wilderness for your faction.
 /f autoclaim [faction name] |	beastfactions.autoclaim.others |	Auto-claim land when you walk over wilderness for others faction.
 /f fly |	none |	Fly inside your factions land.
-/f invite <player name> |	none	| Invite a player to your faction.
-/f invite cancel <player name> |	none	| Cancel an invitation of a player to your faction.
+/f invite [player name] |	none	| Invite a player to your faction.
+/f invite cancel [player name] |	none	| Cancel an invitation of a player to your faction.
 /f join [faction name]	| none	| Join to a faction that has invited you. If the player is admin bypassing he will be able to join to any faction.
-/f chat <channel> (Channel must be a relation) |	none |	Open a relation chat.
+/f chat [channel] (Channel must be a relation) |	none |	Open a relation chat.
 /f bypass |	beastfactions.bypass	| Start admin bypassing, this will overide any permission.
 /f unclaim |	none |	Unclaim the chunk you are standing in from your faction.
-/f unclaim <radius> |	none |	Unclaim chunks from your faction in a radius.
+/f unclaim [radius] |	none |	Unclaim chunks from your faction in a radius.
 /f unclaim [faction name] |	beastfactions.unclaim.others |	Unclaim the chunk you are standing in from the target faction.
 /f config <setting> <value> |	factions.config |	Set configuration values in the conf.json. 
 /f convert <backend> |	console only |	Convert from your current backend to a new backend (JSON). New backends will be added in the future (MYSQL).
