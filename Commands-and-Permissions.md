@@ -13,10 +13,12 @@ Command | Permission | Meaning
 /f fly |	none |	Fly inside your factions land.
 /f invite <player name> |	none	| Invite a player to your faction.
 /f invite cancel <player name> |	none	| Cancel an invitation of a player to your faction.
-/f join 	| factions.chat	| Toggle chat modes or specify which channel you want to be in (public, alliance, faction, truce)
-/f chatspy |	factions.chatspy |	Enable spying on all private chat channels.
-/f claim [radius] [faction] |	factions.claim	| Claim land for your faction given an optional radius. Admins can specify other factions and claim for them.
-/f claimline <chunks> [direction] [faction] |	factions.claimline |	Claim land in a line for your faction given an optional length and direction. Admins can specify other factions and claim for them.
+/f join [faction name]	| none	| Join to a faction that has invited you. If the player is admin bypassing he will be able to join to any faction.
+/f chat <channel> (Channel must be a relation) |	none |	Open a relation chat.
+/f bypass |	beastfactions.bypass	| Start admin bypassing, this will overide any permission.
+/f unclaim |	none |	Unclaim the chunk you are standing in from your faction.
+/f unclaim <radius> |	none |	Unclaim chunks from your faction in a radius.
+/f unclaim [faction name] |	beastfactions.unclaim.others |	Unclaim the chunk you are standing in from the target faction.
 /f config <setting> <value> |	factions.config |	Set configuration values in the conf.json. 
 /f convert <backend> |	console only |	Convert from your current backend to a new backend (JSON). New backends will be added in the future (MYSQL).
 /f create <name> |	factions.create |	Create a faction with the given name.
