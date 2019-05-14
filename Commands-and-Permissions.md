@@ -28,5 +28,25 @@ Command | Permission | Meaning
 /f home |	none |	Go to your factions home.
 /f sethome |	none |	Sets your factions home at your current location.
 /f listpermissions |	none |	Shows a list with the available faction permissions and their description.
-
+/f perms gui/menu |	none |	Open your faction permissions gui.
+/f perms addtoplayer [player name] [permission name]|	none |	Adds the permission to a player.
+/f perms addtorole [role name] [permission name]|	none |	Adds the permission to a role.
+/f perms removefromplayer [player name] [permission name]|	none |	Removes the permission from a player.
+/f perms removefromrole [role name] [permission name]|	none |	Removes the permission from a role.
+/f map |	none |	Displays the current map.
+/f map auto |	none |	Displays the current map every time the player changes of chunk.
+/f money |	none |	Displays your faction´s bank balance.
+/f money deposite/add [amount] |	none |	Deposits the specified amount of money in your faction`s bank.
+/f money withdraw/take [amount] |	none |	Withdraws the specified amount of money from your faction`s bank.
+/f near |	none |	Shows near players from your faction.
+/f powerboost [player name] [amount]|	beastfactions.powerboost|	Sets the power of a player to the specified amount.
+/f reload |	beastfactions.reload|	Reloads the plugin.
+/f rename [new name]|	none |	Renames your faction to the new name you want.
+/f top |	none |	Displays the current top.
+/f top gui|	none |	Displays the current top as a GUI.
+/f top progress [progress index]|	none |	Allows you to see the progress of your faction.
+/f top progress save |	beastfactions.topprogress.save|	Makes a snapshot of the current top and saves it.
+/f top progress recordlist |	none |	Displays a list with the current top snapshots of your faction.
+/f top setprice spawner [spawner type] [new price]|	beastfactions.top.changeprices |	Changes the price of a spawner of the selected type (automatic changes).
+/f top setprice [block material] [new price]|	beastfactions.top.changeprices |	Changes the price of a block of the selected material (automatic changes).
 
