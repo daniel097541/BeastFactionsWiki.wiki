@@ -11,6 +11,8 @@ Command | Permission | Meaning
 /f autoclaim |	none |	Auto-claim land when you walk over wilderness for your faction.
 /f autoclaim [faction name] |	beastfactions.autoclaim.others |	Auto-claim land when you walk over wilderness for others faction.
 /f fly |	none |	Fly inside your factions land.
+/f leave |	none |	Leave your actual faction, i hope you find one better.
+/f kick [player name]|	none |	Kicks a player from your faction.
 /f invite [player name] |	none	| Invite a player to your faction.
 /f invite cancel [player name] |	none	| Cancel an invitation of a player to your faction.
 /f join [faction name]	| none	| Join to a faction that has invited you. If the player is admin bypassing he will be able to join to any faction.
@@ -25,5 +27,6 @@ Command | Permission | Meaning
 /f corner [world name]|	none |	Shows what factions own the corners of the selected world.
 /f home |	none |	Go to your factions home.
 /f sethome |	none |	Sets your factions home at your current location.
+/f listpermissions |	none |	Shows a list with the available faction permissions and their description.
 
 
