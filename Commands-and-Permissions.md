@@ -49,4 +49,17 @@ Command | Permission | Meaning
 /f top progress recordlist |	none |	Displays a list with the current top snapshots of your faction.
 /f top setprice spawner [spawner type] [new price]|	beastfactions.top.changeprices |	Changes the price of a spawner of the selected type (automatic changes).
 /f top setprice [block material] [new price]|	beastfactions.top.changeprices |	Changes the price of a block of the selected material (automatic changes).
+/f warn [faction name]|	beastfactions.warn|	Warns a faction that has broken the rules.
+/f warp gui |	none |	Shows you the warp gui of your faction
+/f warp list|	none |	Displays a text list of your warps in chat.
+/f warp create [warp name]|	none |	Creates a new warp at your actual location(every warp has a custom permission).
+/f warp remove [warp name]|	none |	Removes a warp.
+/f warp update [warp name]|	none |	Updates an existing warp.
+/f role create [role name] [role prefix] [is default role (true/false)] [priority(number)]|	none |	Creates a new role.
+/f role list|	none |	Displays a list with all roles and its permissions.
+/f role remove [role name]|	none |	Removes a role.
+/f role changeprefix [role name] [new prefix]|	none |	Changes the prefix of a role.
+/f role set [player name] [role name]|	none |	Sets a role to a player.
+/f role priority [role name] [new priority]|	FACTION OWNER ONLY|	Changes the priority of a role, a lower priority will make it a lower role.
+
 
