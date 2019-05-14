@@ -20,3 +20,10 @@ Command | Permission | Meaning
 /f unclaim [radius] |	none |	Unclaim chunks from your faction in a radius.
 /f unclaim [faction name] |	beastfactions.unclaim.others |	Unclaim the chunk you are standing in from the target faction.
 /f unclaimall |	none |	Unclaim all of your factions land (requires confirmation).
+/f weclaim/worldeditclaim [faction name]|	beastfactions.worldedit.claim |	Claim a world edit selection for a faction (useful for claiming warzone/safezone)
+/f corner |	none |	Shows what factions own the corners of the current world.
+/f corner [world name]|	none |	Shows what factions own the corners of the selected world.
+/f home |	none |	Go to your factions home.
+/f sethome |	none |	Sets your factions home at your current location.
+
+
