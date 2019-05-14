@@ -17,7 +17,7 @@ Command | Permission | Meaning
 /f invite cancel [player name] |	none	| Cancel an invitation of a player to your faction.
 /f join [faction name]	| none	| Join to a faction that has invited you. If the player is admin bypassing he will be able to join to any faction.
 /f chat [channel] (Channel must be a relation) |	none |	Open a relation chat.
-/f bypass |	beastfactions.bypass	| Start admin bypassing, this will overide any permission.
+/f bypass |	beastfactions.admin-bypass	| Start admin bypassing, this will overide any permission.
 /f unclaim |	none |	Unclaim the chunk you are standing in from your faction.
 /f unclaim [radius] |	none |	Unclaim chunks from your faction in a radius.
 /f unclaim [faction name] |	beastfactions.unclaim.others |	Unclaim the chunk you are standing in from the target faction.
