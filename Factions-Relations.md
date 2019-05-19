@@ -3,7 +3,7 @@ Unlimited and completly customizable relations! Are you tired of always the same
 
 ## What aspects are customizable? --> Spoiler: Everything
 Here is an example of all the options that can be customized for the Ally relation (and every other)
-```
+```yaml
         Ally:
           has-chat-channel: true
           default-relation: false
