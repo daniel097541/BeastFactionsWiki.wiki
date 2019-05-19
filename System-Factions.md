@@ -5,7 +5,7 @@ In other plugins they are called warzone, safezone and wilderness, they are the 
 You can manipulate everything you want on them, even create new ones or remove the existing.
 Here is a sample configuration of wilderness:
 
-```
+```yaml
       Wilderness:
         name: Wilderness
         color: '&2'
