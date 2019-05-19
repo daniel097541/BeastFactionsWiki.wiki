@@ -40,6 +40,9 @@ Just like the chat top but in a fancy gui!
 
 **What is that?**
 
+![](https://i.imgur.com/YhusJmI.jpg)
+
+
 A feature to save and visualize how your faction is progressing in top with customizable intervals for autosaving the top every day!
 
 After someone really insistent asked me to add this feature (JesusX0 - JNBusiness LTD#3844) i implemented it.
