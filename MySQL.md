@@ -8,6 +8,7 @@ This has been always wanted by users (included me) since using YML & JSON files 
 Just toggle on this option in the Main-Config.yml file  (it is the first option)
 ```yaml
 use-mysql-mode: true
+
 ´´´
 
 And then configure your database details in the MySQL.yml file and restart your server:
