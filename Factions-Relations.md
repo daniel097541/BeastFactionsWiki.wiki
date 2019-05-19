@@ -3,7 +3,7 @@ Unlimited and completly customizable relations! Are you tired of always the same
 
 ## What aspects are customizable? --> Spoiler: Everything
 Here is an example of all the options that can be customized for the Enemy relation (and every other)
-`
+```
         Enemy:
           default-relation: true
           requires-request: false
@@ -37,7 +37,7 @@ Here is an example of all the options that can be customized for the Enemy relat
             deny-block-place-message: '&cYou cant place blocks in enemy land!'
             deny-pvp-message: '&cYou cant hurt enemy players!'
             deny-command-message: '&cYou cant use that command in enemy land!'
-`
+```
 
 ## Creating a new role
 
