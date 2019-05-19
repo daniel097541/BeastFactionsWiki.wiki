@@ -33,3 +33,15 @@ With this command you will be able to add a permission to a relation, this means
 - Add permission: `/f perm addtorelation <relation_name> <permission>`
 - Remove permission: `/f perm removefromrelation <relation_name> <permission>`
 
+
+#Permissions GUI
+
+To avoid using all the commands mentioned before, you may use this feature, a gui to manage permissions, it makes a way more simple the management.
+
+- Command: `/f perms gui/menu`
+
+
+![](https://i.imgur.com/sYxVNEG.png)
+
+
+
