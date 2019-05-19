@@ -32,8 +32,10 @@ Command | Permission | Meaning
 /f perms gui/menu |	none |	Open your faction permissions gui.
 /f perms addtoplayer [player name] [permission name]|	none |	Adds the permission to a player.
 /f perms addtorole [role name] [permission name]|	none |	Adds the permission to a role.
+/f perms addtorelation [relation name] [permission name]|	none |	Adds the permission to a relation, the permission must be relation permissable.
 /f perms removefromplayer [player name] [permission name]|	none |	Removes the permission from a player.
 /f perms removefromrole [role name] [permission name]|	none |	Removes the permission from a role.
+/f perms removefromrelation [relation name] [permission name]|	none |	Removes the permission from a relation, the permission must be relation permissable.
 /f map |	none |	Displays the current map.
 /f map auto |	none |	Displays the current map every time the player changes of chunk.
 /f money |	none |	Displays your faction´s bank balance.
