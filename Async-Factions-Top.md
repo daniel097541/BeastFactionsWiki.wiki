@@ -13,6 +13,14 @@ But.. Bukkit api cant be accessed in a different thread!
 Yeah thats right but thats why the plugin saves the relevant information of the top entities, only the small and light tasks are made in the main server thread.
 
 
+## Commands
+
+* See the top: `/f top <page>`
+* See the top details of a faction: `/f top <faction_name>`
+* Open the top in a gui: `/f top gui/menu`
+* Set the value of a spawner: `/f top setvalue spawner <spawner_type> <value>`
+* Set the value of a block: `/f top setvalue <block_name> <value>`
+
 
 ## Epic spawners compatibility
 
