@@ -2,41 +2,32 @@
 Unlimited and completly customizable relations! Are you tired of always the same relations with same names and characteristics? Just create a new one and let your players use it!
 
 ## What aspects are customizable? --> Spoiler: Everything
-Here is an example of all the options that can be customized for the Enemy relation (and every other)
+Here is an example of all the options that can be customized for the Ally relation (and every other)
 ```
-        Enemy:
-          default-relation: true
-          requires-request: false
-          cancel-fly-on-near-player: true
-          colour: '&c'
+        Ally:
+          has-chat-channel: true
+          default-relation: false
+          colour: '&d'
+          requires-request: true
+          cancel-fly-on-near-player: false
           settings:
             allow-teleport-in-land: false
-            command-blacklist-mode: true
-            blocked-commands-in-land:
-            - etpa
-            - tpa
-            - tpahere
-            - etpahere
-            - tpyes
-            - etpyes
-            - tpaccept
-            - etpaccept
-            - etpno
-            - tpno
-            - tpdeny
-            - etpdeny
+            command-blacklist-mode: false
+            blocked-commands-in-land: []
             command-whitelist-mode: false
-            allowed-commands-in-land:
-            - home
-            - spawn
-            allow-pvp: true
+            allowed-commands-in-land: []
+            allow-pvp: false
             allow-build: false
             allow-block-break: false
           messages:
-            deny-block-break-message: '&cYou cant break blocks in enemy land!'
-            deny-block-place-message: '&cYou cant place blocks in enemy land!'
-            deny-pvp-message: '&cYou cant hurt enemy players!'
-            deny-command-message: '&cYou cant use that command in enemy land!'
+            deny-block-break-message: '&cYou cant break blocks in ally land!'
+            deny-block-place-message: '&cYou cant place blocks in ally land!'
+            deny-pvp-message: '&cYou cant hurt ally players!'
+            deny-command-message: '&cYou cant use that command in ally land!'
+          Chat-Mode-Settings:
+            prefix: '&7[ {faction_name} &7]'
+            sufix: '&7>'
+            format-crafted: '{prefix} {relation_color}{player_name} {sufix} &e{message}'
 ```
 
 ## Creating a new role
