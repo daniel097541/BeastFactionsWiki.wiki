@@ -32,7 +32,7 @@ Here is an example of all the options that can be customized for the Ally relati
 
 ## Creating a new relation
 
-To create a new relation, just copy the code above and add it just bellow the latest relation in your config, the configure each setting as you want, the plugin will recognize and initialize it once you restart the server, and then you will have a new relation ready to be used!
+To create a new relation, just copy the code above and add it just bellow the latest relation in your config, then configure each setting as you want, the plugin will recognize and initialize it once you restart the server, and then you will have a new relation ready to be used!
 
 
 ## Chat mode settings
