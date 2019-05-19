@@ -40,4 +40,9 @@ To create a new relation, just copy the code above and add it just bellow the la
 Each relation can have a chat mode, but you can make it without a chat mode just initialize the relation with the option:
 `has-chat-channel: false`
 
+# **Warning **
+
+Never, i repeat, **NEVER** remove the own-faction-relation created by default
+
+
 
