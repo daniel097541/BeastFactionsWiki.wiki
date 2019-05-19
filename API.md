@@ -4,7 +4,9 @@ Ive designed this plugin since the first day thinking in developers, so here is 
 
 ## How to hook into the plugin?
 
-Just get the API that you want (internal, external) by using this methods:
+**The SRC in this repository is an Interface-Only code, the main logic of the plugin is not implemented here so dont expect this code to work.**
+
+Just download and compile the source, add it to your project and get the API that you want (internal, external) by using this methods:
 
 ```java
         IBeastFactionsInternalAPI internalAPI = BeastFactions.getInstance().getInternalApi();
