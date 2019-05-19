@@ -30,13 +30,14 @@ Here is an example of all the options that can be customized for the Ally relati
             format-crafted: '{prefix} {relation_color}{player_name} {sufix} &e{message}'
 ```
 
-## Creating a new role
+## Creating a new relation
 
-Use this command to create a new role for your faction:
+To create a new relation, just copy the code above and add it just bellow the latest relation in your config, the configure each setting as you want, the plugin will recognize and initialize it once you restart the server, and then you will have a new relation ready to be used!
 
-`/f role create <role_name> <prefix> <default(true/false)> <priority(number)>`
 
-- Role name: `the name that Will identify the role to manage its permissions.`
-- Role prefix: `the prefix of the role in the factions chat.`
-- Default role: `if the users should adquire this role while they get into the faction, the value of this field has to be a boolean, true or false.`
-- Priority: `the priority that the role Will have towards other roles, a role with a higher priority Will be more important than others with lower priority, for exanple a mod with permission to kick players wont be able to kick an admin.` 
+## Chat mode settings
+
+Each relation can have a chat mode, but you can make it without a chat mode just initialize the relation with the option:
+`has-chat-channel: false`
+
+
