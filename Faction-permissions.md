@@ -6,13 +6,30 @@ Every action in a faction, building, breaking blocks, flying, kicking people etc
 To see in-game a list of the main permissions and their descriptions you can use the command:
 `/f listpermissions`
 
-## Creating a new role
+## Adding a permission to a single player
 
-Use this command to create a new role for your faction:
+Use this command to add to a player in your faction a certain permission:
 
-`/f role create <role_name> <prefix> <default(true/false)> <priority(number)>`
+- Add permission: `/f perm addtoplayer <relation_name> <permission>`
+- Remove permission: `/f perm removefromplayer <relation_name> <permission>`
 
-- Role name: `the name that Will identify the role to manage its permissions.`
-- Role prefix: `the prefix of the role in the factions chat.`
-- Default role: `if the users should adquire this role while they get into the faction, the value of this field has to be a boolean, true or false.`
-- Priority: `the priority that the role Will have towards other roles, a role with a higher priority Will be more important than others with lower priority, for exanple a mod with permission to kick players wont be able to kick an admin.` 
+
+## Adding a permission to a role
+
+By using this command you will add a permission to a role, and every player with that role will be able to do the action related to the permission, the command looks like this:
+
+- Add permission: `/f perm addtorole <relation_name> <permission>`
+- Remove permission: `/f perm removefromrole <relation_name> <permission>`
+
+(Since roles are customizable, every faction will have a different list of roles)
+
+
+
+## Adding a permission to a relation
+
+With this command you will be able to add a permission to a relation, this means that any player from any faction that has that relation with your faction, will be able to do the action related to the permission in your faction´s land!
+
+
+- Add permission: `/f perm addtorelation <relation_name> <permission>`
+- Remove permission: `/f perm removefromrelation <relation_name> <permission>`
+
