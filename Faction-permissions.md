@@ -47,7 +47,8 @@ When you click on it, it will open another gui, in this case, it will contain a 
 
 ![](https://i.imgur.com/2Pt9dc3.png)
 
-Then if you click over a role, it will open another gui, in this case, it will contain a item for each permission, permissions that the role doesnt have, appear in red, in other case the will appear in green:
+Then if you click over a role, it will open another gui, in this case, it will contain a item for each permission, permissions that the role doesnt have, appear in red, in other case the will appear in green.
+To add/remove any permission, just click over it!
 
 ![](https://i.imgur.com/n764pv0.png)
 
