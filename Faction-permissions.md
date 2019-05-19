@@ -40,8 +40,8 @@ To avoid using all the commands mentioned before, you may use this feature, a gu
 
 - Command: `/f perms gui/menu`
 
-
-![](https://i.imgur.com/sYxVNEG.png)
+Inside the gui you can find 3 buttons, every one is corresponding to another gui, for example roles gui
+![](https://i.imgur.com/427sA0e.png)
 
 
 
