@@ -43,5 +43,6 @@ To avoid using all the commands mentioned before, you may use this feature, a gu
 Inside the gui you can find 3 buttons, every one is corresponding to another gui, for example roles gui
 ![](https://i.imgur.com/427sA0e.png)
 
+When you click on it, it will open another gui, in this case, it will contain a button for every role that your faction has:
 
-
+![](https://i.imgur.com/2Pt9dc3.png)
