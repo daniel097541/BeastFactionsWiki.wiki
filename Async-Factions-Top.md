@@ -19,6 +19,15 @@ Yeah thats right but thats why the plugin saves the relevant information of the 
 Yeah, stacked spawners will be counted in the top! Now you will be able to use epicspawners in a factions server with a nice and real top!
 
 
+# Top GUI
+
+Just like the chat top but in a fancy gui!
+
+![](https://i.imgur.com/N6V29qp.png)
+
+![](https://i.imgur.com/JMfEgFT.png)
+
+
 # Top Progress
 
 **What is that?**
