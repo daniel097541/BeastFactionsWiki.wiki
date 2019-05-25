@@ -64,5 +64,14 @@ Command | Permission | Meaning
 /f role changeprefix [role name] [new prefix]|	none |	Changes the prefix of a role.
 /f role set [player name] [role name]|	none |	Sets a role to a player.
 /f role priority [role name] [new priority]|	FACTION OWNER ONLY|	Changes the priority of a role, a lower priority will make it a lower role.
+/f owner|	none |	Displays a list with the names of the owners of the current claim.
+/f owner add [player name]|	none |	Adds a player to the list of owners of the claim.
+/f owner remove [player name]|	none |	Removes a player from the list of owners of the claim.
+/f paypal [faction name]|	none |	Displays the paypal direction of the faction.
+/f paypal set [paypal address]|	OWNER ONLY |	Changes the paypal address of your faction.
+
+
+
+
 
 
