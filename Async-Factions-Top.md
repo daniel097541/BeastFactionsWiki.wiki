@@ -27,6 +27,10 @@ Yeah thats right but thats why the plugin saves the relevant information of the 
 Yeah, stacked spawners will be counted in the top! Now you will be able to use epicspawners in a factions server with a nice and real top!
 
 
+## WildStacker
+
+Just install [wildstacker](https://www.spigotmc.org/resources/%E2%AD%90%EF%B8%8F-wildstacker-%E2%AD%90%EF%B8%8F-stack-mobs-items-blocks-spawners-with-hopper-support.60648/)and beastfactions and everything will run just like if the spawners werent stacked!!!
+
 # Top GUI
 
 Just like the chat top but in a fancy gui!
