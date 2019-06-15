@@ -12,6 +12,7 @@ The rest of the placeholders should be usable by any plugin supporting placehold
 
 Player Placeholder | Description
 --- | ---
+%beastfactions_player_name% | The player's name
 %beastfactions_player_faction% | The player's faction name
 %beastfactions_player_power% | The player's power
 %beastfactions_player_role% | The player's role in his faction
