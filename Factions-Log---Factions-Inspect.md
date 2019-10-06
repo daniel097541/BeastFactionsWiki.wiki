@@ -5,4 +5,4 @@ This feature is basically a log to spy the players that are in your faction, it 
 ## How do i visualize this?
 
 Simple, HasteBin, when you request the log of a player for instance, it will generate a hastebin document and send you the link just like this example:
-[img]https://i.imgur.com/cDGmq40.png[/img]
+![](https://i.imgur.com/cDGmq40.png)
