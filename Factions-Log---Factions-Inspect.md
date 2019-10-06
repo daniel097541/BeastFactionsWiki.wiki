@@ -28,15 +28,6 @@ Configuration:
   log-block-placing: true
   log-block-breaking: true
   log-interactions-with-blocks: true
-Messages:
-  block-placing-message: '&a{player_name} &eplaced block &7{block} &eat &7{location}
-    &ewith date and time: &7{date_time}'
-  block-breaking-message: '&a{player_name} &ebroke block &7{block} &eat &7{location}
-    &ewith date and time: &7{date_time}'
-  interaction-message: '&a{player_name} &einteracted with a &7{item} &eat &7{location}
-    &ewith date and time: &7{date_time}'
-  command-performed-message: '&a{player_name} &eperformed the command &7{command}
-    &ewith date and time: &7{date_time}'
 Log-Messages:
   block-placing-message: '{date_time} >> {player_name} placed block {block} at {location}'
   block-breaking-message: '{date_time} >> {player_name} broke block {block} at {location}'
