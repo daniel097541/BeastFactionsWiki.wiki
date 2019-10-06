@@ -6,3 +6,10 @@ This feature is basically a log to spy the players that are in your faction, it 
 
 Simple, HasteBin, when you request the log of a player for instance, it will generate a hastebin document and send you the link just like this example:
 ![](https://i.imgur.com/cDGmq40.png)
+
+## How do i use the command?
+
+The command has something called "filters", with these filters you will be able to choose the right information that you want to visualize, here are the main filters:
+
+- [x] Player filter: `` asd ``
+
