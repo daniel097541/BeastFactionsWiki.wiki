@@ -11,5 +11,9 @@ Simple, HasteBin, when you request the log of a player for instance, it will gen
 
 The command has something called "filters", with these filters you will be able to choose the right information that you want to visualize, here are the main filters:
 
-- [x] Player filter: `` asd ``
+- [x] Player filter: `` Filters by player, for example, /f log BrutalFiestas   will show you the logs of the player brutalfiestas!``
+
+- [x] Action filter: `` Filters by action performed, there are multiple actions available and they are these: BLOCK_BREAK, BLOCK_PLACE, INTERACT, INTERACT_WITH_ENTITY, COMMAND, LOGIN, LOGOUT.  So if you use the command: /f log BrutalFiestas COMMAND    the log will display all the commands that the player has performed!``
+
+- [x] Day filter: `` Filters by day in witch the action took place, it should be used like this:   DAY-year-month-day  So, if you write: /f log BrutalFiestas COMMAND DAY-2019-1-1  the log will show you all the commands performed by BrutalFiestas the 1 of january of 2019!  `` 
 
