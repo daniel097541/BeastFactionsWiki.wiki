@@ -69,6 +69,8 @@ Command | Permission | Meaning
 /f owner remove [player name]|	none |	Removes a player from the list of owners of the claim.
 /f paypal [faction name]|	none |	Displays the paypal direction of the faction.
 /f paypal set [paypal address]|	OWNER ONLY |	Changes the paypal address of your faction.
+/f upgrades |	OWNER ONLY |	Opens the upgrades GUI!.
+/f log |	OWNER ONLY |	Shows the log of what tha hell the players are doing in their faction!.
 
 
 
